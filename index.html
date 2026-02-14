@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Izaz 💖</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            text-align: center;
+            color: white;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 45px;
+            margin-top: 80px;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px white; }
+            to { text-shadow: 0 0 25px pink; }
+        }
+
+        .box {
+            background: rgba(255,255,255,0.2);
+            padding: 30px;
+            border-radius: 20px;
+            width: 80%;
+            max-width: 500px;
+            margin: auto;
+            backdrop-filter: blur(10px);
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 30px;
+            background: white;
+            color: #ff4b91;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        #hiddenMessage {
+            display: none;
+            margin-top: 20px;
+            font-size: 20px;
+        }
+
+        #counter {
+            margin-top: 15px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Izaz 💕</h1>
+
+    <div class="box">
+        <p>You are my favorite notification 🥹</p>
+        <p>You’re my peace, my chaos, my everything.</p>
+        <p>I’d choose you in every lifetime.</p>
+
+        <div id="counter"></div>
+
+        <button onclick="showMessage()">Click for Surprise 🎁</button>
+        <div id="hiddenMessage">
+            I love you more than words can explain ❤️
+        </div>
+    </div>
+
+    <audio autoplay loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function showMessage() {
+            document.getElementById("hiddenMessage").style.display = "block";
+        }
+
+        // 💕 Change this date to your relationship start date
+        const startDate = new Date("2024-01-01");
+        const today = new Date();
+        const diffTime = Math.abs(today - startDate);
+        const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+
+        document.getElementById("counter").innerHTML = 
+            "We’ve been together for 💖 " + diffDays + " days";
+    </script>
+
+</body>
+</html>
